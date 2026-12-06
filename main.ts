@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const SENTENCE =
-  "We are delaying the game because the ratings board has questions about the horse, and frankly, so do we.";
+  "We're delaying the game another year because the soundtrack deserves a better game.";
 
 const outputDir = "/output";
 
