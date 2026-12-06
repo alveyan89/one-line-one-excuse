@@ -4,7 +4,7 @@ A single-sentence entry for the bounty: an excuse for why a game studio has dela
 
 ## The sentence
 
-> We're delaying the game one last time because our protagonist still can't swim, and we refuse to send him out into the world like that.
+> We're delaying the game again because our final boss took one look at the preorder numbers and asked for a minute, and honestly, he can have it.
 
 ## How to run
 
