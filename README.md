@@ -8,7 +8,7 @@ A single-sentence entry for the bounty: an excuse for why a game studio has dela
 
 ## The sentence
 
-> We are delaying the game because the dragon got out, and until we find her, all we have is 90 gigabytes of very nervous horses.
+> We are delaying the game because the ratings board has questions about the horse, and frankly, so do we.
 
 ## How to run
 
